@@ -1,0 +1,362 @@
+'''dados=('pedro', 25)
+
+pessoas = list()
+pessoas.append(dados[:]) #coloquei lista dentro da outra lista dados
+
+print(pessoas) #vai printar a lista dados, pq a lista pessoas n tinha mais nada
+
+pessoas = ['pedro', 25], ['Maria', 19], ['joana', 33] #Lista composta = lista dentro de lista
+
+print(pessoas[0][0]) #item da lista, e item dentro da lista
+print(pessoas[1][1])
+print(pessoas[2][0])
+print(pessoas[1])
+
+
+
+teste = list()
+teste.append('Gustavo')
+teste.append(40)
+print(teste)
+galera=list()
+galera.append(teste[:]) #importante colocar [:] para fazer a cópia da lista anterior
+teste[0]='Beatriz'
+teste[1]= '23'
+galera.append(teste[:])
+print(galera)
+
+
+
+
+
+galera = [['joao', 19], ['ana', 33], ['joaquim',13], ['maria', 45]]
+print(galera [0][1], galera[2][0])
+
+for p in galera:
+    print(p)           #Printa as sublistas
+    print(p[0])         #printa só a idade
+
+print('-*'*30)
+
+galera = list()
+dado = list()
+
+for c in range (0,3):
+    dado.append(str(input('Nome: ')))
+    dado.append(int(input('Idade: ')))
+    galera.append(dado[:])
+    dado.clear()            #limpa, o código só funciona por que tem uma copia do dado [:]
+    print(galera)
+
+total_maior = total_menor = 0
+
+for p in galera:
+    if p[1]>=18:
+        print(f'{p[0]} é maior de idade')
+        total_maior +=1
+    else:
+        print(f' {p[0]} é menor de idade')
+        total_menor +=1
+
+print(f'Temos {total_maior} maiores e {total_menor} menores de idade')
+
+'''
+#Desafios
+
+#Desafio 84:
+'''faça um programa que leia o nome e peso de várias pessoas,
+guardando tudo em uma lista.  No final, mostre:
+
+a) Quantas pessoas foram cadastradas;           OK
+b) uma listagem com as pessoas mais pesadas     
+c) uma listagem com as pessoas mais leves
+
+#Quer continuar? cadastrada e pergunta de novo.'''
+
+
+'''dados = list()
+total_pessoas = 0
+while True:
+    dados.append(str(input('Nome: ')))
+    dados.append(float(input('Peso: ')))
+
+    continuar = str(input('Deseja continuar? [S/N]: ')).upper().strip()
+    total_pessoas +=1
+
+    if continuar == 'N':
+        break
+
+print(f'Foram cadastradas {total_pessoas} pessoas')'''
+
+
+
+#Verificando os pesos:
+
+'''Não esquecerás jamais: 
+       p não é uma posição fixa
+p é uma variável que representa um índice []
+
+
+        "  dados[p]  "
+           significa:
+pegue o item da posição atual '''
+
+
+
+
+
+'''pesos = list()
+for p in range (1,len(dados), 2):  #fazendo a lista de pesos só com os itens de peso da lista, sem o nomes :)
+    pesos.append(dados[p])         #guarda esses pesos na lista de pesos
+
+maior_peso = max(pesos)
+menor_peso= min(pesos)
+
+
+
+#descobrindo o NOME da pessoa mais pesada
+
+
+for p in range (1,len(dados), 2):  #vamos percorrer a lista inteira, pulando de 2 em 2, pois queremos só os pesos.
+    if dados[p] == maior_peso:     #dados [p] é o item peso, da lista dados
+        print(f'A pessoa mais pesada é {dados[p -1]}')      # nome é o item na posição antes do maior peso (dados[p])
+
+
+        #percorre a lista e ve o maior peso, ao chegar, ve quem está na posição de mair
+
+
+#Descobrindo o nome da pessoa mais leve:
+
+for p in range (1, len(dados), 2):                          #percorre a lista
+    if dados[p] == menor_peso:                              #se o peso for igual ao menor peso min(peso)
+        print(f'A pessoa mais leve é {dados[p - 1]}')
+
+
+
+print(f'A lista cadastrada é: {dados}')
+
+
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+#Desafio 85:
+'''Crie um programa onde o usuario possa digitar 7 valores numéricos e cadastre numa única lista 
+que mantenha separado os pares e os impares'''
+
+
+'''
+valores = list()
+pares = list()
+qtd_pares = 0
+impares = list()
+qtd_impares = 0
+
+for c in range (1,8):
+    valores.append(int(input('Digite um número inteiro: ')))
+#Varrer a lista
+for n in range(len(valores)):
+    if valores[n] % 2 == 0:
+        qtd_pares+= 1
+        pares.append(valores[n])
+    else:
+        qtd_impares+= 1
+        impares.append(valores[n])
+
+print(f'Pares: {pares} '
+      f'Ímpares: {impares}')
+
+print(f'Você digitou {qtd_pares} números pares e {qtd_impares} números ímpares')
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+        #Desafio 86:
+'''Crie um programa que crie uma matriz de dimensão 3x3
+e preencha valores lidos pelo teclado.   No final, mostre na tela com a formatação correta.'''
+
+#Digite um valor para [0,0] [0,1]...
+''' 
+
+posicoes = list()
+pos00 = (int(input('Digite um número para [0,0]: ')))
+pos01 = (int(input('Digite um número para [0,1]: ')))
+pos02 = (int(input('Digite um número para [0,2]: ')))
+pos10 = (int(input('Digite um número para [1,0]: ')))
+pos11 = (int(input('Digite um número para [1,1]: ')))
+pos12 = (int(input('Digite um número para [1,2]: ')))
+pos20 = (int(input('Digite um número para [2,0]: ')))
+pos21 = (int(input('Digite um número para [2,1]: ')))
+pos22 = (int(input('Digite um número para [2,2]: ')))
+
+print('pos00, pos01, pos02\npos10, pos11, pos12\npos20, pos21, pos22')'''
+
+
+#Resolução Guanabara
+
+'''
+matriz = [ [0,0,0], [0,0,0], [0,0,0] ]  #Matriz é uma lista com 3 listas(linhas) dentro
+#Para alimentar os valores:
+for l in range(0, 3):                   #Linha
+    for c in range (0,3):               #Coluna
+        matriz [l][c] = int(input(f'Digite um valor para a posição [{l}, {c}]: '))
+#Para Posicionar as linhas e colunas
+for l in range (0,3):
+    for c in range (0,3):
+        print(f'[{matriz[l][c]:^5}]', end='')  # print com a formatação de matriz com itens centralizados
+    print()
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+#Desafio 87:
+'''Aprimore o desafio anterior mostrando no final:
+a) a soma de todos os valores pares digitados.
+b) a soma dos valores da terceira coluna.
+c) o maior valor da segunda linha'''
+
+
+'''
+matriz = [ [0,0,0], [0,0,0], [0,0,0] ]
+qtd_pares = 0
+soma_pares = 0
+soma_coluna = 0
+maior_valor = 0
+
+
+#Guardando valores na matriz
+for l in range(0,3):
+    for c in range (0,3):
+        matriz [l][c] = int(input(f'Digite um valor para [{l}, {c}]: '))
+
+#Montando a estrutura da matriz
+for l in range (0,3):
+    for c in range (0,3):
+        print(f'[{matriz[l][c]:^5}]', end='')
+    print()
+
+#Testando valores
+for l in range (0,3):
+    for c in range (0,3):
+
+        if matriz[l][c] % 2 ==0:
+            qtd_pares += 1
+            soma_pares += matriz[l][c]
+
+for l in range (0,3):
+    soma_coluna += matriz[l][2]         #Coluna 2 é a 3a coluna da matriz
+    
+for c in range (0,3):
+    if c == 0:                          #Se primeira coluna
+        maior_valor = matriz [1][c]
+    elif matriz[1][c] > maior_valor:
+        maior_valor = matriz[1][c]
+
+
+
+
+print(f'Quantidade de pares: {qtd_pares} Soma dos pares: {soma_pares}')
+print(f'A soma dos valores da 3ª coluna é: {soma_coluna}')
+print(f'O maior valor da 2ª linha é {maior_valor} ')
+
+'''
+
+
+
+
+
+
+
+
+#Desafio 88:
+'''Faça um programa que ajude o jogador da mega a criar palpites. O programa vai perguntar quantos jogos serão jogados 
+e vai sortear 6 números entre 1 e 60 para cada jogo, cadastrando tudo em uma lista composta.'''
+
+#lista de números e #lista de sorteios
+
+'''
+import random
+
+palpites = []
+qtd_jogos = int(input('Quantos jogos você deseja fazer? '))
+
+for jogo in range(0,qtd_jogos):
+    sequencia = []                      #lista de UM jogo
+    for n_sorteados in range(0,6):
+        escolha_pc = random.randint(1,60)
+        sequencia.append(escolha_pc)
+    palpites.append(sequencia)
+
+print('Legal! Meus palpites são: ', palpites)
+
+'''
+
+
+
+
+
+
+
+
+#Desafio 89:
+'''crie um programa que leia nome e duas notas de vários alunos e guarde tudo em uma lista composta. 
+No final, mostre um boletim contendo a média de cada um e permita que o usuário possa mostrar 
+as notas de cada aluno, individualmente.'''
+
+#inputa a notas e pergunta se quer continuar, quando n quiser cont programa mostra as nots médias
+#quer mostrar as notas de qual aluno? 1 (  [1]   )
+
+
+'''notas_alunos = list()
+
+while True:
+    nome = str(input('Nome do aluno: '))
+    nota1 = float(input('Nota 1: '))
+    nota2 = float(input('Nota 2: '))
+    continuar = str(input('Deseja continuar? [S/N] ')).strip().upper()
+
+    media = (nota1 + nota2)/2
+
+    notas_alunos.append([nome, media])
+
+
+    if continuar == 'N':
+        break
+
+print(notas_alunos)
+
+for aluno in notas_alunos:          #Faz a varredura em cada pessoa cadastrada
+    print(f'Noome do Aluno: {aluno[0]}\nMédia obtida: {aluno[1]}')
+    
+    '''
+
